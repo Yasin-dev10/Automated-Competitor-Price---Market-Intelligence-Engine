@@ -1,0 +1,16 @@
+[
+  {
+    "competitor": "Demo Shop",
+    "url": "https://example.com/products",
+    "product_card_selectors": ["[data-product-card]", ".product-card", "xpath=//article[@data-product-card]"],
+    "name_selectors": ["[data-product-name]", "meta[itemprop='name']"],
+    "product_id_selectors": ["[data-product-id]", "[data-sku]", "meta[itemprop='sku']"],
+    "current_price_selectors": ["[data-current-price]", ".product-price", "span[price]", "meta[itemprop='price']"],
+    "original_price_selectors": ["[data-original-price]", ".was-price"],
+    "availability_selectors": ["[data-availability]", "link[itemprop='availability']"],
+    "stock_count_selectors": ["[data-stock-count]", "[data-inventory-count]"],
+    "max_scroll_rounds": 6,
+    "scroll_pause_min_seconds": 1.5,
+    "scroll_pause_max_seconds": 4.2
+  }
+]
